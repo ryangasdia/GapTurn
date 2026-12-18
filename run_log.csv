@@ -1,0 +1,1 @@
+set_id,operator,date_local,lot,coupon_L,coupon_R,run_name,free_L_mm,free_R_mm,L_gap_N_mm,L_gap_E_mm,L_gap_S_mm,L_gap_W_mm,R_gap_N_mm,R_gap_E_mm,R_gap_S_mm,R_gap_W_mm,L_delay_s,R_delay_s,ambient_C,rail_V,cal_file,raw_file,temperature_file,reseat_index,excluded,reason,observations

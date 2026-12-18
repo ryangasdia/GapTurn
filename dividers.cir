@@ -1,0 +1,13 @@
+GapTurn NTC divider DC model - nominal 10k B3950 - no ADC loading
+.param Tdeg=25
+V1 ref 0 DC 3.3
+R1 ref A0 10000
+R2 ref A1 10000
+R3 ref A2 10000
+R4 ref A3 10000
+R5 A0 0 {10000*exp(3950*(1/(Tdeg+273.15)-1/298.15))}
+R6 A1 0 {10000*exp(3950*(1/(Tdeg+273.15)-1/298.15))}
+R7 A2 0 {10000*exp(3950*(1/(Tdeg+273.15)-1/298.15))}
+R8 A3 0 {10000*exp(3950*(1/(Tdeg+273.15)-1/298.15))}
+.op
+.end
